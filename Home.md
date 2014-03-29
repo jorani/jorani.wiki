@@ -1,5 +1,6 @@
 # For users
-TODO :Screens description
+## FAQ
+* [[how to change my password ?]]
 
 # For developers
 * [[Anatomy of a controller]] how to develop your own controler.

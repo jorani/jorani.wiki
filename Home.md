@@ -1,6 +1,7 @@
 # For users
 ## FAQ
-* [[how to change my password ?]]
+* [[How to request a leave ?]]
+* [[How to change my password ?]]
 
 ## Advanced configuration
 * [[How to change the content of emails ?]]

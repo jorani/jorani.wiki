@@ -1,7 +1,7 @@
 There are three kind of users in LMS :
-* User
+* User (code 2)
 * Manager
-* Admin
+* Admin (code 1)
 
 # User
 

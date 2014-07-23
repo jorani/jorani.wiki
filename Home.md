@@ -1,10 +1,5 @@
 # For users
-## FAQ
-* [[How to request a leave ?]]
-* [[How to change my password ?]]
-
-## Advanced configuration
-* [[How to change the content of emails ?]]
+See http://leave-management-system.org/
 
 # For developers
 * [[Anatomy of a controller]] how to develop your own controler.

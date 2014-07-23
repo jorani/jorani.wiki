@@ -7,19 +7,18 @@ Public and private keys are stored into <code>assets/keys/public.pem</code> and 
 # Frontend encryption
 Let's take the example of the login form :
 
-<br />
-<tt>
-echo form_open('session/login', $attributes); ?><br />
-<br />
-    < label for="login">Login</label><br />
-    < input type="input" name="login" id="firstname" value="<?php echo set_value('login'); ?>" autofocus required /><br /><br />
-    < input type="hidden" name="CipheredValue" id="CipheredValue" /><br />
-</ form><br />
-    < label for="password">Password</label><br />
-    < input type="password" name="password" id="password" required /><br />
-    <br />
-    < button id="send" class="btn btn-primary">Login</ button><br />
-</tt>
+
+`
+echo form_open('session/login', $attributes); ?>
+    < label for="login">Login</label>
+    < input type="input" name="login" id="firstname" value="<?php echo set_value('login'); ?>" autofocus required />
+    < input type="hidden" name="CipheredValue" id="CipheredValue" />
+< /form>
+    < label for="password">Password</label>
+    < input type="password" name="password" id="password" required />
+    < button id="send" class="btn btn-primary">Login</ button>
+`
+
 
 As you notice, the password field is not sent to the server as it is not part of the form. Instead, its encrypted value is sent via <tt>CipheredValue</tt> field. Please consult <code>views/session/login</code> view to see a simple example of encryption on the client side with jsEncrypt javascript library. We'll simply say that a public key is set by the controller into a TEXTAREA and that this key is used to encrypt the data.
 

@@ -1,5 +1,6 @@
 # For users
-See http://leave-management-system.org/
+Online docuementation :  http://leave-management-system.org/
+Google group : https://groups.google.com/forum/#!forum/lms-users
 
 # For developers
 * [[Anatomy of a controller]] how to develop your own controler.

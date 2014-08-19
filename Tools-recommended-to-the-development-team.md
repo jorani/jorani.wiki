@@ -1,1 +1,2 @@
 * This application has been developed using Netbeans. For your convienence, a project defintion file is committed along the code (although using NB is not mandatory).
+* Fake SMTP server. Many solutions exist from the python smtpd fake server that you can start from the command line to the smtp4dev.exe utility (provided into <code>lms/tests/</code>) if you are using Windows.

@@ -1,6 +1,6 @@
 # Introduction
 
-This release contains some breaking changes into the configuration files. Indeed, Jorani had to be migrated to CodeIgniter 3.X because PHP7.1 doesn't support anymore some functions used by CI2.X. We strongly encourage you to make a fresh install and to rebuild `config/config.php` and `config/database.php`.
+This release contains some breaking changes into the configuration files. Indeed, Jorani had to be migrated to CodeIgniter 3.X because PHP7.1 doesn't support anymore some functions used by CI2.X. We strongly encourage you to make a fresh install and to rebuild `config/config.php`, `config/email.php` and `config/database.php`.
 
 # Recommendations
 
@@ -18,6 +18,9 @@ https://github.com/bbalet/jorani/blob/master/application/config/database.php
 
 ## LDAP Search filter (for Microsoft AD)
 
+## Disable the departement calendar
+
+Set `disable_department_calendar` into `config/config.php` to TRUE in order to disable the menu entry 'departement'.
 
 # Bug fixed
 

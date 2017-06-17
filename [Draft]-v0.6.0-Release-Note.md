@@ -14,6 +14,10 @@ This release contains some breaking changes into the configuration files. Indeed
 Jorani is shipped with a default `config/database.php` file that illustrates how to configure a database connection using PDO extension. You may refer to the file contained into GH reposirory so as to compare with ours in case of problems:
 https://github.com/bbalet/jorani/blob/master/application/config/database.php
 
+# Change of behaviour
+
+Check boxes 'Include sub-entities' and 'Include day offs' are now opted in by default in calendars/global and calendars/tabular.
+
 # New features
 
 ## LDAP Search filter (for Microsoft AD)

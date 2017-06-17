@@ -22,6 +22,14 @@ Check boxes 'Include sub-entities' and 'Include day offs' are now opted in by de
 
 ## LDAP Search filter (for Microsoft AD)
 
+You need to switch `ldap_enabled` to TRUE and fill `ldap_host`, `ldap_port`, and `ldap_basedn`.
+Then fill the following new parameters:
+ 
+ * `ldap_search_enabled` to TRUE.
+ * `ldap_search_user` with a valid credential (most of the time a service account).
+ * `ldap_search_password` with the password of the service account.
+ * `ldap_search_pattern` with a search pattern, but let %s that symbolizes the user identifier (e.g. 'cn=%s').
+
 ## Disable the departement calendar
 
 Set `disable_department_calendar` into `config/config.php` to TRUE in order to disable the menu entry 'departement'.

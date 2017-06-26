@@ -1,5 +1,7 @@
 # Introduction
 
+**IMPORTANT:**  This version needs a database patch. Please apply the following patch `sql/patch_to_0.6.0.sql` shipped with the application. Note that this patch is not cumalitive and that you can execute it many times without data or integrity damages.
+
 This release contains some breaking changes into the configuration files. Indeed, Jorani had to be migrated to CodeIgniter 3.X because PHP7.1 doesn't support anymore some functions used by CI2.X. We strongly encourage you to make a fresh install and to rebuild `config/config.php`, `config/email.php` and `config/database.php`.
 
 # Recommendations
